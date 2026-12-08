@@ -25,6 +25,7 @@ this repository contains my leetcode submissions on DSA
 | [0073-set-matrix-zeroes](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -271,6 +272,7 @@ this repository contains my leetcode submissions on DSA
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0260-single-number-iii](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0260-single-number-iii) |
@@ -394,6 +396,7 @@ this repository contains my leetcode submissions on DSA
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/pavanpasupuleti344/leetcode-solutions/tree/master/0078-subsets) |
 ## Sliding Window
 |  |
 | ------- |
